@@ -1,11 +1,9 @@
-# ================================
+
 # Importação de bibliotecas
-# ================================
 import pandas as pd
 import os
-# ================================
+
 # Base de conhecimento
-# ================================
 
 base_referencias = {
     "meio ambiente": [
@@ -47,10 +45,8 @@ df_base = pd.DataFrame(dict([(k, pd.Series(v)) for k, v in base_referencias.item
 print("\n=== Base de conhecimento carregada ===")
 print(df_base)
 
-# ================================
-# Função de recomendação
-# ================================
 
+# Função de recomendação
 def recomendar_referencias(tema):
     tema = tema.lower().strip()
 
@@ -70,10 +66,7 @@ def recomendar_referencias(tema):
     print("- Google Acadêmico")
     print("- SciELO")
 
-# ================================
 # Programa principal
-# ================================
-
 while True:
   print("\n=== Assistente Inteligente de Referências Acadêmicas ===")
   tema_usuario = input("Digite o tema do seu trabalho: ")
